@@ -3,9 +3,9 @@
 cask "zamu-desktop" do
   arch arm: "arm64", intel: "x64"
 
-  version "0.14.0"
-  sha256 arm:   "c0ec3fc77ec5642a57cccb1eecab9a0d82a63e6ee7680a50c9b1210cfb5c4b2b",
-         intel: "5ef0347b277de3f67cc0feb37ce10cac9ebeca5b38892af254d5d8f70952b42d"
+  version "0.15.0"
+  sha256 arm:   "ea3cf87141ea71a792a6ed3a114a1f74847db10797dc58f6336d1c7db0477c55",
+         intel: "f79d173aa1c9399e98509511e265bbe84d539254dd4c6586c7f0dc9159c39e69"
 
   url "https://github.com/reddevsdotio/zamu/releases/download/#{version}/Zamu-#{version}-#{arch}.dmg"
   name "Zamu"
