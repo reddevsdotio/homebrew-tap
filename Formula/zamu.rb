@@ -3,8 +3,8 @@
 class Zamu < Formula
   desc "Command-line client for Zamu, self-hosted project management for AI agents"
   homepage "https://github.com/reddevsdotio/zamu"
-  url "https://registry.npmjs.org/@reddevs/zamu/-/zamu-0.18.0.tgz"
-  sha256 "b940431e6d28a616838de75491efaf2b17a4518942d4b3090e68b68ad1c5f2b6"
+  url "https://registry.npmjs.org/@reddevs/zamu/-/zamu-0.19.0.tgz"
+  sha256 "7e4bc312afc400c0856cc57bdaebe021a41d653f918b9d86ad4d128013486ade"
   license "MIT"
 
   depends_on "node"
